@@ -111,7 +111,7 @@ export default function QueueSimulator() {
       {/* Main Content */}
       <main className="container mx-auto px-4 py-8 max-w-7xl">
         {/* Info Banner */}
-        <Alert className="mb-6 border-accent bg-accent-light/30 animate-fade-in">
+        <Alert className="mb-6 border-accent animate-fade-in" style={{ backgroundColor: 'hsl(var(--accent-light) / 0.3)' }}>
           <Info className="h-5 w-5 text-accent" />
           <AlertDescription className="text-foreground">
             <strong>Model M/M/2:</strong> Sistem antrian dengan pola kedatangan Poisson (M), 
