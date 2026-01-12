@@ -148,7 +148,8 @@ code {
     
     /* Result highlight box */
     .result-highlight {
-        @apply bg-accent-light border-l-4 border-accent p-4 rounded-r-md;
+        @apply border-l-4 border-accent p-4 rounded-r-md;
+        background-color: hsl(var(--accent-light));
     }
     
     /* Formula display */
